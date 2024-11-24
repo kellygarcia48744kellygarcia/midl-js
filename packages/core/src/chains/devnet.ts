@@ -4,7 +4,7 @@ export const devnet: Chain = {
 	id: 0x309,
 	rpcUrls: {
 		default: {
-			http: ["http://52.30.195.20:8545"],
+			http: ["http://54.75.35.100:8545"],
 		},
 	},
 	name: "midl",
